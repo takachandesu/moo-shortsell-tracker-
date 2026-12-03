@@ -1852,5 +1852,23 @@
   "sr_total": 43.8,
   "sr_restricted": 35.4,
   "sr_unrestricted": 8.4
+ },
+ {
+  "date": "2026-12-02",
+  "nk_close": 60632.73,
+  "nk_change": 276.88,
+  "prime_volume": null,
+  "sr_total": 45.3,
+  "sr_restricted": 36.0,
+  "sr_unrestricted": 9.3
+ },
+ {
+  "date": "2026-12-03",
+  "nk_close": 61609.9,
+  "nk_change": 977.17,
+  "prime_volume": null,
+  "sr_total": 42.4,
+  "sr_restricted": 33.3,
+  "sr_unrestricted": 9.1
  }
 ]

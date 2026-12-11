@@ -1900,11 +1900,20 @@
  },
  {
   "date": "2026-12-09",
-  "nk_close": null,
-  "nk_change": null,
+  "nk_close": 59354.99,
+  "nk_change": -657.34,
   "prime_volume": null,
   "sr_total": 44.3,
   "sr_restricted": 35.5,
   "sr_unrestricted": 8.8
+ },
+ {
+  "date": "2026-12-10",
+  "nk_close": 59814.04,
+  "nk_change": 459.05,
+  "prime_volume": null,
+  "sr_total": 43.7,
+  "sr_restricted": 33.7,
+  "sr_unrestricted": 10.0
  }
 ]
